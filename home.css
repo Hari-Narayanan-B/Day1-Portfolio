@@ -1,0 +1,135 @@
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #2D2D23;
+    padding: 12px;
+}
+nav{
+    text-align: center;
+}
+nav a{
+   color: white;
+    margin: 10px;
+}
+body{
+    background-color: oklab(lightness a b);
+    background-size: cover;
+    padding-top: 60px;
+    padding-bottom: 40px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    margin-top: 200px;
+    margin-left: 100px;
+    width:800px;
+    height:300px;
+}
+.image{
+    margin-top:-350px;
+    margin-left: 1250px;
+    
+}
+.info-row {
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+.info-col {
+    padding: 20px;
+}
+.info-col h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+.info-col ul {
+    list-style:circle;
+    padding-left: 0;
+}
+.row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    padding-bottom: 10px;
+}
+.col {
+    background: white;
+    padding: 20px;
+    flex: 1 1 auto;
+    min-width: 220px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.icon {
+    margin-bottom: 15px;
+    background: #fff;
+    padding: 15px;
+    display: inline-block;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.container h1{
+    color: darkred;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.container h2{
+    color: rgb(147, 50, 50);
+}
+.container p{
+    color: black;
+}
+.sub_container1{
+    margin-top: 100px;
+    color: rgb(147, 50, 50);
+    text-align:center;
+    line-height: 50%;
+}
+.sub_container{
+    padding: 20px;
+     color: darkred;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.sub_container h2{
+    text-align: center;
+    height:10px;
+}
+form{
+    border-radius: 10px;
+     width: 100%;
+     text-align: center;
+}
+.contact{
+    width: 1300px;
+    padding-top: 50px;
+    text-align: center;
+    padding-left: 110px;
+}
+input{
+     width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      padding: 10px;
+}
+textarea{
+    width: 100%;
+    margin-bottom: 10px;
+     height: 80px;
+}
+button{
+    border-radius: 5px; 
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #2D2D23;
+    color: white;
+    text-align: center;
+    padding: 1px;
+}
